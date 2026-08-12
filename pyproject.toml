@@ -1,0 +1,25 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "py-ona"
+description = "Optimized Noise-reduction Averaging (ONA) smoothing for black carbon aethalometer data."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "Justin Bandoro" }]
+keywords = ["aethalometer", "black-carbon", "smoothing", "ona", "air-quality"]
+dependencies = ["numpy"]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/jbandoro/py-ona"
+Repository = "https://github.com/jbandoro/py-ona"
+
+[tool.maturin]
+features = ["python"]
+module-name = "ona"
+
+[dependency-groups]
+dev = ["maturin>=1.7,<2.0", "pytest>=8", "numpy", "pandas"]
