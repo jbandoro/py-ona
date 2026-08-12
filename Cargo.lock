@@ -89,7 +89,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ona"
+name = "ona-rs"
 version = "0.1.0"
 dependencies = [
  "numpy",
