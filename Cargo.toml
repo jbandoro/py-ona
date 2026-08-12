@@ -1,6 +1,6 @@
 [package]
 name = "ona"
-version = "0.1.0"
+version = "0.1.0-beta.1"
 edition = "2021"
 description = "Optimized Noise-reduction Averaging (ONA) smoothing for black carbon aethalometer data."
 license = "MIT"
@@ -19,7 +19,7 @@ default = []
 python = ["dep:pyo3", "dep:numpy"]
 
 [dependencies]
-pyo3 = { version = "0.29", features = ["extension-module"], optional = true }
+pyo3 = { version = "0.29", features = ["extension-module", "abi3-py312"], optional = true }
 numpy = { version = "0.29", optional = true }
 
 [profile.release]
