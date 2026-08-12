@@ -1,5 +1,5 @@
 [package]
-name = "ona"
+name = "ona-rs"
 version = "0.1.0-beta.1"
 edition = "2021"
 description = "Optimized Noise-reduction Averaging (ONA) smoothing for black carbon aethalometer data."
@@ -9,6 +9,7 @@ repository = "https://github.com/jbandoro/py-ona"
 homepage = "https://github.com/jbandoro/py-ona"
 keywords = ["aethalometer", "black-carbon", "smoothing", "ona", "air-quality"]
 categories = ["science", "algorithms"]
+exclude = ["tests/data/*.csv", "assets/*"]
 
 [lib]
 name = "ona"
