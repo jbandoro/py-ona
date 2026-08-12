@@ -21,5 +21,8 @@ Repository = "https://github.com/jbandoro/py-ona"
 features = ["python"]
 module-name = "ona"
 
+[tool.ruff]
+target-version = "py312"
+
 [dependency-groups]
-dev = ["maturin>=1.7,<2.0", "pytest>=8", "numpy", "pandas"]
+dev = ["maturin>=1.7,<2.0", "pytest>=8", "pandas", "prek>=0.4"]

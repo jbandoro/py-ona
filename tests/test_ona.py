@@ -1,16 +1,13 @@
 from pathlib import Path
 
 import numpy as np
+import ona
 import pandas as pd
 import pytest
 
-import ona
-
 MIN_WINDOW_SIZE = 1
 
-BC_INTEGRATION_FILE = (
-    Path(__file__).resolve().parents[0] / "data/integration.csv"
-)
+BC_INTEGRATION_FILE = Path(__file__).resolve().parents[0] / "data/integration.csv"
 
 
 @pytest.mark.parametrize(
@@ -68,6 +65,4 @@ def test_smooth_integration():
         .astype(np.float64)
     )
     smoothed = ona.smooth(values, timestamps)
-    assert np.allclose(
-        smoothed, sample_df["expected_ona"].to_numpy(), equal_nan=True
-    )
+    assert np.allclose(smoothed, sample_df["expected_ona"].to_numpy(), equal_nan=True)
