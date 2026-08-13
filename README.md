@@ -3,7 +3,7 @@
 Optimized noise-reduction averaging (ONA) smoothing for black carbon aethalometer data.
 
 ONA smoothing reduces noise in black carbon time series using a variable, per-sample centered rolling mean.
-Periods that have little change get a wider window (more smoothing), while volatile periods get a narrower window (to preserve real signal). See the EPA's [Optimized Noise-reduction Algorithm (ONA) program](https://www.epa.gov/air-research/optimized-noise-reduction-algorithm-ona-program-improves-black-carbon-particle).
+Periods that have little change get a wider window (more smoothing), while volatile periods get a narrower window (to preserve real signal). See the EPA's [Optimized Noise-reduction Algorithm (ONA) program](https://www.epa.gov/air-research/optimized-noise-reduction-algorithm-ona-program-improves-black-carbon-particle) and the paper [Post-processing Method to Reduce Noise while Preserving High Time Resolution in Aethalometer Real-time Black Carbon Data](http://www.aaqr.org/Doi.php?id=8_AAQR-11-05-OA-0055&v=11&i=5&m=10&y=2011).
 
 The numeric algorithm is implemented in Rust (the [`ona`](Cargo.toml) crate) along with PyO3 bindings so it can be
 used in Python.
