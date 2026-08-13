@@ -2,7 +2,7 @@
 name = "ona-rs"
 version = "0.1.0"
 edition = "2021"
-description = "Optimized Noise-reduction Averaging (ONA) smoothing for black carbon aethalometer data."
+description = "Optimized noise-reduction algorithm (ONA) smoothing for black carbon aethalometer data."
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/jbandoro/py-ona"

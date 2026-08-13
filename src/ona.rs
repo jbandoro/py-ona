@@ -1,4 +1,4 @@
-//! Implements the black carbon ONA (Optimized Noise-reduction Averaging)
+//! Implements the black carbon ONA (Optimized Noise-reduction Algorithm)
 //! smoothing numeric algorithm.
 //!
 //! ONA smoothing reduces noise in black carbon time series using a variable,

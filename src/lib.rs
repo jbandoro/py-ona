@@ -1,4 +1,4 @@
-//! ONA (Optimized Noise-reduction Averaging) smoothing for black carbon aethalometers measurements.
+//! ONA (Optimized Noise-reduction Algorithm) smoothing for black carbon aethalometers measurements.
 //!
 //! ONA smoothing reduces noise in black carbon time series using a variable,
 //! per-sample centered rolling mean: quiet regions get a wider window (more
